@@ -3,8 +3,6 @@ import json
 import os
 import re
 
-from google import genai
-
 MODEL = os.getenv("GEMINI_MODEL", "gemini-flash-latest")
 NO_ANSWER = "The data here does not answer that."
 RULES = f"""You explain mutual fund results to a beginner in India.
@@ -15,6 +13,8 @@ Use plain words and at most 80 words."""
 
 
 def ask(question, facts):
+    from google import genai  # imported here because it is slow to load, and most visitors never ask
+
     client = genai.Client(http_options={"api_version": "v1beta"})  # reads the key from GEMINI_API_KEY
     reply = client.models.generate_content(
         model=MODEL,

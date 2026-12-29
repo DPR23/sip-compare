@@ -2,6 +2,8 @@
 
 Shows what a monthly investment (SIP) in Indian mutual funds would have become, and answers questions about the result in plain words.
 
+**Live demo:** https://sip-compare.onrender.com (free hosting, so the first visit can take up to a minute)
+
 ![The app](screenshot.png)
 
 ## What it does

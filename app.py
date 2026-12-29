@@ -68,9 +68,9 @@ st.plotly_chart(chart, width="stretch")
 
 # --- Questions ---
 st.subheader("Ask about these results")
-question = st.text_input("Your question", placeholder="Which fund had the smaller fall?")
+question = st.text_input("Your question", placeholder="Which fund had the smaller fall?", max_chars=200)
 if question and not os.getenv("GEMINI_API_KEY"):
-    st.info("Set GEMINI_API_KEY to turn on answers.")
+    st.info("Questions are not switched on here yet. They need a Gemini API key in GEMINI_API_KEY.")
 elif question:
     try:
         answer = ask_ai.ask(question, results)

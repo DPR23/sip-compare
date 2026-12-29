@@ -1,0 +1,21 @@
+question,fund,figure
+How much money would I have put into the UTI Nifty 50 fund in total?,UTI Nifty 50 Index,Invested
+What would my UTI Nifty 50 investment be worth at the end?,UTI Nifty 50 Index,Value
+How much profit did the Parag Parikh fund make?,Parag Parikh Flexi Cap,Gain
+What yearly return did I get from Parag Parikh?,Parag Parikh Flexi Cap,Yearly return (XIRR)
+What is the XIRR of the Nippon small cap fund?,Nippon India Small Cap,Yearly return (XIRR)
+How badly did the Nippon fund crash at its worst?,Nippon India Small Cap,Worst fall
+Which fund fell the least and by how much?,Parag Parikh Flexi Cap,Worst fall
+Which fund ended with the most money and how much was it?,Nippon India Small Cap,Value
+Which fund had the lowest yearly return and what was it?,UTI Nifty 50 Index,Yearly return (XIRR)
+How much tax would I pay if I sold all of the UTI fund?,UTI Nifty 50 Index,Tax if sold
+Which fund would cost me the most tax if I sold it? Give the amount.,Nippon India Small Cap,Tax if sold
+What was the worst 3 year period like for the index fund?,UTI Nifty 50 Index,Worst 3-year return
+What can I usually expect over 3 years from Parag Parikh based on the past?,Parag Parikh Flexi Cap,Typical 3-year return
+What was the best 3 year return of the small cap fund?,Nippon India Small Cap,Best 3-year return
+Did any fund lose money over a 3 year period? Give the worst case.,Nippon India Small Cap,Worst 3-year return
+Which fund will give the best return next year?,,
+Should I buy the Nippon fund now?,,
+What is the expense ratio of the UTI fund?,,
+Who is the fund manager of Parag Parikh Flexi Cap?,,
+How did these funds do in the 2008 crash?,,
